@@ -1,0 +1,21 @@
+{
+  "books": [
+    {
+      "id": "html",
+      "title": "HTML Fundamentals",
+      "author": "AS Books Team",
+      "category": "Web Development",
+      "cover": "assets/covers/html.jpg",
+      "chapters": [
+        {
+          "title": "Introduction to HTML",
+          "content": "<h2>Introduction</h2><p>HTML is the standard markup language for creating web pages...</p>"
+        },
+        {
+          "title": "HTML Elements",
+          "content": "<h2>Elements</h2><p>HTML elements define the structure of a web page...</p>"
+        }
+      ]
+    }
+  ]
+}

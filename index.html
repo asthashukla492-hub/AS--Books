@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Books | Digital Programming Library</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- ================= HEADER ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div class="logo-text">
+                    <h2>AS Books</h2>
+                    <span>Digital Programming Library</span>
+                </div>
+
+            </div>
+
+            <ul class="nav-links">
+
+                <li><a href="#">Home</a></li>
+                <li><a href="#books">Books</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#about">About</a></li>
+
+            </ul>
+
+            <button id="themeBtn">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h1>Learn Programming Through Books</h1>
+
+            <p>
+
+                Read beautifully designed programming books with
+                chapters, code examples, exercises and digital reading
+                experience.
+
+            </p>
+
+            <div class="search-box">
+
+                <input type="text"
+                    id="searchInput"
+                    placeholder="Search programming books...">
+
+                <button id="searchBtn">
+
+                    <i class="fa-solid fa-magnifying-glass"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CATEGORIES ================= -->
+
+    <section id="categories">
+
+        <h2 class="title">
+            Categories
+        </h2>
+
+        <div class="category-container">
+
+            <button class="category active">All</button>
+
+            <button class="category">
+                Programming
+            </button>
+
+            <button class="category">
+                Web Development
+            </button>
+
+            <button class="category">
+                Database
+            </button>
+
+            <button class="category">
+                Computer Science
+            </button>
+
+            <button class="category">
+                Version Control
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= BOOKS ================= -->
+
+    <section id="books">
+
+        <h2 class="title">
+            Programming Books
+        </h2>
+
+        <div id="bookContainer" class="book-grid">
+
+            <!-- Book 1 -->
+
+            <div class="book-card">
+
+                <img src="https://dummyimage.com/220x300/1abc9c/ffffff&text=HTML"
+                    alt="HTML">
+
+                <h3>HTML Fundamentals</h3>
+
+                <p>
+
+                    Learn HTML from beginner to advanced.
+
+                </p>
+
+                <button class="openBook"
+                    data-book="html">
+
+                    Open Book
+
+                </button>
+
+            </div>
+
+            <!-- Book 2 -->
+
+            <div class="book-card">
+
+                <img src="https://dummyimage.com/220x300/3498db/ffffff&text=CSS"
+                    alt="CSS">
+
+                <h3>CSS Essentials</h3>
+
+                <p>
+
+                    Build beautiful responsive websites.
+
+                </p>
+
+                <button class="openBook"
+                    data-book="css">
+
+                    Open Book
+
+                </button>
+
+            </div>
+
+            <!-- Book 3 -->
+
+            <div class="book-card">
+
+                <img src="https://dummyimage.com/220x300/f39c12/ffffff&text=JavaScript"
+                    alt="JavaScript">
+
+                <h3>JavaScript Basics</h3>
+
+                <p>
+
+                    Learn JavaScript from scratch.
+
+                </p>
+
+                <button class="openBook"
+                    data-book="javascript">
+
+                    Open Book
+
+                </button>
+
+            </div>
+
+            <!-- Remaining books will be added using JavaScript -->
+
+        </div>
+
+    </section>
+
+    <!-- ================= FEATURES ================= -->
+
+    <section class="features">
+
+        <div class="feature">
+
+            <i class="fa-solid fa-book"></i>
+
+            <h3>15+ Books</h3>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-list"></i>
+
+            <h3>120+ Chapters</h3>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-code"></i>
+
+            <h3>500+ Examples</h3>
+
+        </div>
+
+        <div class="feature">
+
+            <i class="fa-solid fa-book-open-reader"></i>
+
+            <h3>Interactive Reading</h3>
+
+        </div>
+
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+
+    <section id="about">
+
+        <div class="about">
+
+            <h2>About AS Books</h2>
+
+            <p>
+
+                AS Books is a digital library made for students,
+                developers and coding enthusiasts.
+
+                Each book contains original chapters, examples,
+                practice exercises and an interactive reader.
+
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer>
+
+        <h2>
+
+            <i class="fa-solid fa-book-open"></i>
+
+            AS Books
+
+        </h2>
+
+        <p>
+
+            Learn • Practice • Build
+
+        </p>
+
+        <p>
+
+            © 2026 AS Books
+
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,332 @@
+/* ===================================
+   AS BOOKS - READER.CSS (PART 1)
+=================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#222;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+header{
+    background:#ffffff;
+    box-shadow:0 2px 10px rgba(0,0,0,.08);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:18px 40px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo i{
+    width:55px;
+    height:55px;
+    border-radius:14px;
+    background:#16a34a;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:22px;
+}
+
+.logo h2{
+    color:#111;
+}
+
+.logo p{
+    color:#777;
+    font-size:13px;
+}
+
+.nav-buttons{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+.nav-buttons a,
+.nav-buttons button{
+
+    border:none;
+    background:#16a34a;
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 20px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.nav-buttons a:hover,
+.nav-buttons button:hover{
+
+    background:#15803d;
+
+}
+
+/* ===========================
+   MAIN LAYOUT
+=========================== */
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:320px 1fr;
+
+    gap:30px;
+
+    max-width:1450px;
+
+    margin:40px auto;
+
+    padding:0 30px;
+
+}
+
+/* ===========================
+   SIDEBAR
+=========================== */
+
+.sidebar{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:25px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    height:calc(100vh - 150px);
+
+    overflow:auto;
+
+}
+
+.book-cover{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-bottom:20px;
+
+}
+
+.book-cover img{
+
+    width:200px;
+
+    border-radius:12px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+#bookTitle{
+
+    text-align:center;
+
+    margin-bottom:10px;
+
+}
+
+#bookAuthor{
+
+    text-align:center;
+
+    color:#777;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================
+   BOOK INFO
+=========================== */
+
+.book-info{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:12px;
+
+    margin-bottom:25px;
+
+}
+
+.book-info div{
+
+    background:#f7f7f7;
+
+    padding:12px;
+
+    border-radius:10px;
+
+    text-align:center;
+
+}
+
+.book-info h3{
+
+    font-size:13px;
+
+    margin-bottom:6px;
+
+    color:#16a34a;
+
+}
+
+.book-info p{
+
+    font-size:14px;
+
+}
+
+/* ===========================
+   TABLE OF CONTENTS
+=========================== */
+
+.toc-title{
+
+    margin:20px 0;
+
+    color:#111;
+
+}
+
+#toc{
+
+    list-style:none;
+
+}
+
+#toc li{
+
+    padding:14px;
+
+    border-radius:10px;
+
+    margin-bottom:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+}
+
+#toc li:hover{
+
+    background:#16a34a;
+
+    color:white;
+
+}
+
+#toc li.active{
+
+    background:#16a34a;
+
+    color:white;
+
+}
+
+/* ===========================
+   READER AREA
+=========================== */
+
+main{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.08);
+
+    min-height:850px;
+
+}
+
+.progress{
+
+    width:100%;
+
+    height:8px;
+
+    background:#e5e5e5;
+
+    border-radius:50px;
+
+    overflow:hidden;
+
+    margin-bottom:35px;
+
+}
+
+#progressBar{
+
+    width:25%;
+
+    height:100%;
+
+    background:#16a34a;
+
+    transition:.4s;
+
+}
+
+.chapter h1{
+
+    font-size:42px;
+
+    margin-bottom:20px;
+
+}
+
+.chapter p{
+
+    font-size:18px;
+
+    line-height:1.9;
+
+    margin-bottom:22px;
+
+    color:#444;
+
+}

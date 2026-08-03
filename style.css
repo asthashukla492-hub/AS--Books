@@ -1,0 +1,301 @@
+/* ==========================
+   GOOGLE RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f7fb;
+    color:#222;
+    line-height:1.6;
+}
+
+/* ==========================
+   NAVBAR
+========================== */
+
+.navbar{
+
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:18px 8%;
+
+    background:#ffffff;
+
+    position:sticky;
+    top:0;
+
+    z-index:1000;
+
+    box-shadow:0 3px 12px rgba(0,0,0,.08);
+
+}
+
+.logo{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+}
+
+.logo-icon{
+
+    width:55px;
+    height:55px;
+
+    border-radius:15px;
+
+    background:#16a34a;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    color:#fff;
+
+    font-size:22px;
+
+}
+
+.logo-text h2{
+
+    font-size:24px;
+    color:#111;
+
+}
+
+.logo-text span{
+
+    color:#777;
+    font-size:13px;
+
+}
+
+.nav-links{
+
+    list-style:none;
+    display:flex;
+    gap:35px;
+
+}
+
+.nav-links a{
+
+    text-decoration:none;
+    color:#333;
+    font-weight:500;
+    transition:.3s;
+
+}
+
+.nav-links a:hover{
+
+    color:#16a34a;
+
+}
+
+#themeBtn{
+
+    width:48px;
+    height:48px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:#16a34a;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#themeBtn:hover{
+
+    transform:rotate(20deg);
+
+}
+
+/* ==========================
+   HERO
+========================== */
+
+.hero{
+
+    padding:90px 8%;
+
+    text-align:center;
+
+    background:linear-gradient(135deg,#16a34a,#22c55e);
+
+    color:#fff;
+
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    width:70%;
+
+    margin:auto;
+
+    font-size:18px;
+
+    margin-bottom:40px;
+
+}
+
+/* ==========================
+   SEARCH BOX
+========================== */
+
+.search-box{
+
+    display:flex;
+
+    justify-content:center;
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.search-box input{
+
+    flex:1;
+
+    padding:16px;
+
+    border:none;
+
+    outline:none;
+
+    font-size:16px;
+
+    border-radius:12px 0 0 12px;
+
+}
+
+.search-box button{
+
+    width:70px;
+
+    border:none;
+
+    background:#111;
+
+    color:#fff;
+
+    cursor:pointer;
+
+    border-radius:0 12px 12px 0;
+
+    font-size:20px;
+
+    transition:.3s;
+
+}
+
+.search-box button:hover{
+
+    background:#000;
+
+}
+
+/* ==========================
+   SECTION TITLE
+========================== */
+
+.title{
+
+    text-align:center;
+
+    font-size:35px;
+
+    margin:70px 0 40px;
+
+    color:#111;
+
+}
+
+/* ==========================
+   CATEGORY BUTTONS
+========================== */
+
+.category-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    padding:0 8%;
+
+}
+
+.category{
+
+    padding:12px 25px;
+
+    border:none;
+
+    border-radius:30px;
+
+    background:#fff;
+
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-size:15px;
+
+    font-weight:500;
+
+}
+
+.category:hover{
+
+    background:#16a34a;
+
+    color:#fff;
+
+}
+
+.category.active{
+
+    background:#16a34a;
+
+    color:#fff;
+
+}

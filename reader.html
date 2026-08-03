@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AS Books | Reader</title>
+
+    <link rel="stylesheet" href="reader.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<header>
+
+<nav>
+
+<div class="logo">
+
+<i class="fa-solid fa-book-open"></i>
+
+<div>
+
+<h2>AS Books</h2>
+
+<p>Digital Programming Library</p>
+
+</div>
+
+</div>
+
+<div class="nav-buttons">
+
+<a href="index.html">
+
+<i class="fa-solid fa-house"></i>
+
+Home
+
+</a>
+
+<button id="bookmarkBtn">
+
+<i class="fa-solid fa-bookmark"></i>
+
+Bookmark
+
+</button>
+
+<button id="themeBtn">
+
+<i class="fa-solid fa-moon"></i>
+
+</button>
+
+</div>
+
+</nav>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<div class="container">
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+<div class="book-cover">
+
+<img
+id="bookCover"
+src="https://dummyimage.com/250x350/16a085/ffffff&text=Book"
+alt="Book Cover">
+
+</div>
+
+<h2 id="bookTitle">
+
+Loading...
+
+</h2>
+
+<p id="bookAuthor">
+
+Author : AS Books Team
+
+</p>
+
+<div class="book-info">
+
+<div>
+
+<h3>Difficulty</h3>
+
+<p>Beginner</p>
+
+</div>
+
+<div>
+
+<h3>Language</h3>
+
+<p>English</p>
+
+</div>
+
+<div>
+
+<h3>Pages</h3>
+
+<p>120+</p>
+
+</div>
+
+</div>
+
+<hr>
+
+<h3 class="toc-title">
+
+Table of Contents
+
+</h3>
+
+<ul id="toc">
+
+<li class="active">
+
+Introduction
+
+</li>
+
+<li>
+
+Chapter 1
+
+</li>
+
+<li>
+
+Chapter 2
+
+</li>
+
+<li>
+
+Chapter 3
+
+</li>
+
+<li>
+
+Chapter 4
+
+</li>
+
+<li>
+
+Chapter 5
+
+</li>
+
+</ul>
+
+</aside>
+
+<!-- ================= CONTENT ================= -->
+
+<main>
+
+<div class="progress">
+
+<div id="progressBar">
+
+</div>
+
+</div>
+
+<div class="chapter">
+
+<h1 id="chapterTitle">
+
+Welcome
+
+</h1>
+
+<p id="chapterContent">
+
+Select any chapter from the Table of Contents to begin reading.
+
+This digital library contains original educational material,
+examples and exercises.
+
+</p>
+
+<div class="code-box">
+
+<pre><code>
+
+print("Welcome to AS Books")
+
+</code></pre>
+
+</div>
+
+<h2>
+
+Key Points
+
+</h2>
+
+<ul>
+
+<li>Easy to understand explanations</li>
+
+<li>Programming examples</li>
+
+<li>Exercises after every chapter</li>
+
+<li>Digital reading experience</li>
+
+</ul>
+
+<h2>
+
+Practice Exercise
+
+</h2>
+
+<p>
+
+Create your first program and explain its output.
+
+</p>
+
+</div>
+
+<!-- ================= NAVIGATION ================= -->
+
+<div class="chapter-navigation">
+
+<button id="prevChapter">
+
+<i class="fa-solid fa-arrow-left"></i>
+
+Previous
+
+</button>
+
+<button id="nextChapter">
+
+Next
+
+<i class="fa-solid fa-arrow-right"></i>
+
+</button>
+
+</div>
+
+</main>
+
+</div>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© 2026 AS Books
+
+</p>
+
+<p>
+
+Learn • Practice • Build
+
+</p>
+
+</footer>
+
+<script src="reader.js"></script>
+
+</body>
+</html>
